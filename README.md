@@ -1,2 +1,3 @@
-# OpenPAT-Whats-new-
-An overview of OpenPAT, its current state, development progress, and the work completed so far.
+# OpenPAT — Latest Development Update
+
+Development progress has reached 70%. We're currently working on expanding Lethan's learning capabilities by adding multiple learning systems, planned learning, multiple chapters and AI-persistent memory. The idea is to make learning more connected, where users can follow their own learning plans, move through different chapters and maintain their progress across sessions. We're also working on AI memory that can retain a user's learning state, development progress, completed chapters, previous activities and ongoing goals, allowing the AI to understand where the user left off and continue from there instead of starting fresh every time. These systems are currently being developed and integrated into Lethan.
